@@ -1,6 +1,10 @@
 # Zuiko Suite
 
-**MSFG Host · Too-Five-Nine · The Blue Box**: instruments and a sequencer host by ZuikoMedia, for macOS and Windows.
+**MSFG Host · Too-Five-Nine · The Blue Box**
+
+2 West Coast inspired MPE compatible virtual instruments and a complex sequencer host with built in audio processing, drum machine and external hardware control by ZuikoMedia, for macOS and Windows.
+
+A standalone playground for virtual complex synthesis methodologies based on modular principles.
 
 ![MSFG Host](screenshots/msfg-host/01-sequencer-1-modulation-matrix.png)
 
