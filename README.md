@@ -6,7 +6,7 @@
 
 A standalone playground for virtual complex synthesis methodologies based on modular principles.
 
-![MSFG Host, Too-Five-Nine and The Blue Box](screenshots/zuiko-suite-lead.png)
+![MSFG Host, Too-Five-Nine and The Blue Box](screenshots/zuiko-suite-lead-v2.png)
 
 | | What it is | Formats |
 |---|---|---|
@@ -45,7 +45,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ## MSFG Host
 
-<img src="screenshots/msfg-host/icon.png" width="96" align="right" alt="MSFG Host icon">
+<img src="screenshots/msfghost/icon.png" width="96" align="right" alt="MSFG Host icon">
 
 **Multi Stage Function Generator Host.** A standalone app that plays one plug-in instrument (Audio Unit on macOS, VST3 on Windows), or processes live audio, from two 16-stage sequencers inspired by the Buchla 248 Multiple Arbitrary Function Generator and the RYK 185.
 
@@ -53,7 +53,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### Sequencers
 
-<img src="screenshots/msfg-host/04-sequencer-2.png" width="720" alt="Sequencer 2">
+<img src="screenshots/msfghost/04-sequencer-2.png" width="720" alt="Sequencer 2">
 
 - **Two 16-stage sequencers.** Each loops between a First stage and a Last stage, in one of four directions: Forward, Backward, Ping-pong or Random.
 - **Per-stage controls:**
@@ -94,7 +94,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### Notes and scales
 
-<img src="screenshots/msfg-host/02-sequencer-1-notes-and-scales.png" width="720" alt="Notes and Scales">
+<img src="screenshots/msfghost/02-sequencer-1-notes-and-scales.png" width="720" alt="Notes and Scales">
 
 - Voltage A plays melodies over five octaves from a base note. You can set the gate length, MIDI channel and trigger source (Pulse 1, Pulse 2 or every stage).
 - **14 scales:** Chromatic, Major, Minor, Dorian, Phrygian, Lydian, Mixolydian, Locrian, Harmonic minor, Melodic minor, Major pentatonic, Minor pentatonic, Blues and Whole tone.
@@ -103,7 +103,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### Modulation matrix
 
-<img src="screenshots/msfg-host/01-sequencer-1-modulation-matrix.png" width="720" alt="Modulation matrix">
+<img src="screenshots/msfghost/01-sequencer-1-modulation-matrix.png" width="720" alt="Modulation matrix">
 
 - **16 routes per sequencer.**
 - **Sources:** the sequencer outputs, LFO 1–4 and Env 1–4.
@@ -117,7 +117,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### Generators (4 LFOs)
 
-<img src="screenshots/msfg-host/05-generators.png" width="720" alt="Generators">
+<img src="screenshots/msfghost/05-generators.png" width="720" alt="Generators">
 
 - **25 waveforms:** Sine, Triangle, Ramp Up/Down, Square, Pulse 25% and 12%, Trapezoid, Exp and Log Rise/Fall, Half Sine, Bell, Shark Fin, Double Sine, Bounce, Steps 4 and 8, Stair Triangle, Sample & Hold, Smooth Random, Random Walk, Chaos and Noise.
 - **Sync:**
@@ -128,7 +128,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### Aux Envelopes (4 × DAHDSR)
 
-<img src="screenshots/msfg-host/06-aux-envelopes.png" width="720" alt="Aux Envelopes">
+<img src="screenshots/msfghost/06-aux-envelopes.png" width="720" alt="Aux Envelopes">
 
 - **Triggers:** Free (per second), Clock, a sequencer pulse (every Nth pulse or several per pulse), or MIDI note.
 - **Controls:** Delay, Attack, Hold, Decay, Sustain and Release, plus Gate length and Curve (from linear to exponential).
@@ -137,7 +137,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### Boom-Tic drums
 
-<img src="screenshots/msfg-host/07-boom-tic.png" width="720" alt="Boom-Tic">
+<img src="screenshots/msfghost/07-boom-tic.png" width="720" alt="Boom-Tic">
 
 - **Four drum synths**, synthesised live with no samples. They play even when no instrument is loaded, and the recorder captures them.
 - **25 sound models:**
@@ -162,7 +162,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### MIDI out and hardware maps
 
-<img src="screenshots/msfg-host/08-menu.png" width="720" alt="Menu">
+<img src="screenshots/msfghost/08-menu.png" width="720" alt="Menu">
 
 - **MIDI out port:**
   - **Send**: Everything, Notes + CCs, or Clock only.
@@ -175,7 +175,7 @@ The files are also in the [`releases/`](releases) folder.
 - **Realtime Output** tab: live meters for every output, LFO and envelope.
 - Drawing can use the CPU or GPU (OpenGL). The window can be resized freely.
 
-<img src="screenshots/msfg-host/03-sequencer-1-realtime-output.png" width="720" alt="Realtime Output">
+<img src="screenshots/msfghost/03-sequencer-1-realtime-output.png" width="720" alt="Realtime Output">
 
 ---
 
