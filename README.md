@@ -6,7 +6,7 @@
 
 A standalone playground for virtual complex synthesis methodologies based on modular principles.
 
-![MSFG Host](screenshots/msfg-host/01-sequencer-1-modulation-matrix.png)
+![MSFG Host, Too-Five-Nine and The Blue Box](screenshots/zuiko-suite-lead.png)
 
 | | What it is | Formats |
 |---|---|---|
