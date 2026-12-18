@@ -175,7 +175,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ## Too-Five-Nine
 
-**A Buchla-style complex oscillator voice, played from a keyboard.** Built around a model of the Buchla Model 259 Programmable Complex Waveform Generator, with oscillator waves and low pass gate response matched to recordings of a Buchla Music Easel.
+**A well known WestCoast complex oscillator voice, played from a keyboard.** Built around a model of the Buchla Model 259 Programmable Complex Waveform Generator, with oscillator waves and low pass gate response matched to recordings of a Buchla Music Easel.
 
 ![Too-Five-Nine](screenshots/too-five-nine/panel.png)
 
