@@ -233,8 +233,6 @@ The files are also in the [`releases/`](releases) folder.
 - **Header:** Pan Spread, Level (−48 to +6 dB) and Zoom (50–150 %).
 - **OLED display:** shows the last control you touched, the voices and cores in use, and the pulse source.
 
-![Matched to a Music Easel](screenshots/too-five-nine/easel_comparison.png)
-
 ---
 
 ## The Blue Box
