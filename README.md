@@ -243,6 +243,8 @@ The files are also in the [`releases/`](releases) folder.
 
 **A polyphonic formant synthesizer in the spirit of a small modular case.** Two Bakau formant oscillators run through a three-band filter, a low pass gate with drive, a rotating-head pitch-shifting echo and an FDN reverb.
 
+Inspired heavily by the work of Nathan Moody ([Bandcamp](https://nathanmoody.bandcamp.com/album/tudes-i-blue-box)).
+
 ![The Blue Box](screenshots/the-blue-box/panel.png)
 
 **Signal flow (per voice, 1–8× oversampled):** Mod Bakau → Tangle bus → Bakau Primary Osc → Brothers Three filter → Limbo & Growl LPG + drive → voice pan → Level → Phon echo (shared) → FDN reverb (shared) → stereo out.
@@ -295,8 +297,6 @@ With the matrix hidden, the window ends just below the display:
 - **Header:** Pan Spread, Level and Zoom (50–150 %).
 - **OLED display.**
 - **Mangrover:** sessions and presets from the pre-release Mangrover builds open in The Blue Box.
-
-Inspired heavily by the work of Nathan Moody ([Bandcamp](https://nathanmoody.bandcamp.com/album/tudes-i-blue-box)).
 
 ---
 
