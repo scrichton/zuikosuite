@@ -237,6 +237,10 @@ The files are also in the [`releases/`](releases) folder.
 - **Header:** Pan Spread, Level (−48 to +6 dB) and Zoom (50–150 %).
 - **OLED display:** shows the last control you touched, the voices and cores in use, and the pulse source.
 
+<img src="screenshots/too-five-nine/buchla-208c.jpg" width="33%" alt="Buchla 208C">
+
+Inspired by my Buchla 208C, with all IRs directly captured from this unit's spring reverb.
+
 ---
 
 ## The Blue Box
