@@ -23,11 +23,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ### Installing
 
-**macOS**: unzip and run `ZuikoPlugs Installer.pkg`. Apps go to `/Applications`, plug-ins to `~/Library/Audio/Plug-Ins/Components` (AU) and `~/Library/Audio/Plug-Ins/VST3`, and manuals to `~/Documents/ZuikoPlugs`. The software isn't code-signed. The installer clears the quarantine flag for you, but if macOS still blocks an app, run `after-install.command` from `~/Documents/ZuikoPlugs`, or:
-
-```
-xattr -dr com.apple.quarantine "/Applications/MSFG Host.app"
-```
+**macOS**: unzip and run `ZuikoPlugs Installer.pkg`. Apps go to `/Applications`, plug-ins to `~/Library/Audio/Plug-Ins/Components` (AU) and `~/Library/Audio/Plug-Ins/VST3`, and manuals to `~/Documents/ZuikoPlugs`. The software isn't code-signed. The installer clears the quarantine flag for you, but if macOS still blocks an app, run `after-install.command` from `~/Documents/ZuikoPlugs`.
 
 **Windows**: unzip anywhere and run the `.exe` files. Copy each `.vst3` into `C:\Program Files\Common Files\VST3`. The apps aren't signed, so the first time you run one SmartScreen may show a warning: click **More info**, then **Run anyway**.
 
