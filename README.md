@@ -7,7 +7,7 @@
 | | What it is | Formats |
 |---|---|---|
 | [**MSFG Host**](#msfg-host) | Two 16-stage function-generator sequencers that play any plug-in instrument, with LFOs, envelopes, a modulation matrix, drum synths and hardware-synth control | Standalone app (plus the MSFG-Midi plug-in) |
-| [**Too-Five-Nine**](#too-five-nine) | A Buchla-style complex oscillator voice with wavefolder, low pass gate, binaural panner and spring reverb | AU, VST3, standalone |
+| [**Too-Five-Nine**](#too-five-nine) | A well known WestCoast complex oscillator voice with wavefolder, low pass gate, binaural panner and spring reverb | AU, VST3, standalone |
 | [**The Blue Box**](#the-blue-box) | A polyphonic formant synthesizer with a three-band filter, low pass gate, pitch-shifting echo and FDN reverb | AU, VST3, standalone |
 
 ---
