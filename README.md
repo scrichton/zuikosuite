@@ -45,8 +45,6 @@ The files are also in the [`releases/`](releases) folder.
 
 ## MSFG Host
 
-<img src="screenshots/msfghost/icon.png" width="96" align="right" alt="MSFG Host icon">
-
 **Multi Stage Function Generator Host.** A standalone app that plays one plug-in instrument (Audio Unit on macOS, VST3 on Windows), or processes live audio, from two 16-stage sequencers inspired by the Buchla 248 Multiple Arbitrary Function Generator and the RYK 185.
 
 **Signal flow:** Sequencers 1 and 2 → notes, MIDI and matrix → instrument (or audio input) → channel strip FX 1 → 2 → 3 → mix (+ Boom-Tic drums through their own FX) → output and recorder.
