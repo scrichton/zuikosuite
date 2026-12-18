@@ -273,15 +273,19 @@ xattr -dr com.apple.quarantine "/Applications/MSFG Host.app"
 
 ### Modulation matrix (21 × 18)
 
-![The Blue Box with the matrix hidden](screenshots/the-blue-box/panel_collapsed.png)
+![The Blue Box modulation matrix](screenshots/the-blue-box/matrix.png)
 
 - **Sources:** the same 21 as Too-Five-Nine: noise, random, Pulse, Env A–D, Velocity, Aftertouch, Quad sums, Slide and Note Pitch.
 - **Destinations:** Mod Freq, FM Index, Breeze, Tilt, Formant, Pitch, Brothers Freq, Breadth, Quality, LPG Strike, LPG Decay, LPG Level, Pan, Echo Pitch, Echo Time, Echo Fdbk, Verb Size and Verb Decay.
 - **Pins:** each pin is a depth from −100 to +100 % and can be automated from the host. The matrix can be hidden.
 
+With the matrix hidden, the window ends just below the display:
+
+![The Blue Box with the matrix hidden](screenshots/the-blue-box/panel_collapsed.png)
+
 ### Settings, tuning, presets and MIDI learn
 
-<img src="screenshots/the-blue-box/panel_settings.png" width="49%" alt="Settings"> <img src="screenshots/the-blue-box/panel_learn.png" width="49%" alt="MIDI learn">
+<img src="screenshots/the-blue-box/panel_settings.png" width="24%" alt="Settings panel"> <img src="screenshots/the-blue-box/panel_learn.png" width="74%" alt="MIDI learn mode">
 
 - **Settings:** Voices, Render, MPE and oversampling (1×, 2×, 4× or 8×).
 - **Microtonal tuning:** Scala `.scl` and `.kbm` files, and Key Follow.
