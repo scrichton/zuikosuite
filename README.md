@@ -296,6 +296,8 @@ With the matrix hidden, the window ends just below the display:
 - **OLED display.**
 - **Mangrover:** sessions and presets from the pre-release Mangrover builds open in The Blue Box.
 
+Inspired heavily by the work of Nathan Moody ([Bandcamp](https://nathanmoody.bandcamp.com/album/tudes-i-blue-box)).
+
 ---
 
 ## Credits
