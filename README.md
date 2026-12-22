@@ -39,6 +39,18 @@ The files are also in the [`releases/`](releases) folder.
 
 Too-Five-Nine and The Blue Box are available as plug-ins for Akai MPC hardware. There is no MPC version of MSFG Host: the MPC is a much better sequencer in this context, and every function of the plug-ins can be automated within the MPC.
 
+**Installing on MPC**
+
+These steps follow the OpenMPC [Getting Started guide](https://github.com/open-mpc/mpc-vst-plugins/blob/main/docs/GETTING_STARTED.md), which has more detail.
+
+1. **Check your MPC.** It needs MPC OS 3.10.1 or later (see Preferences > Info). Gen 1 (Live, Live II, One, X, Key, Force) and Gen 2 (Live III, One G2, Key G2, XL) models are supported.
+2. **Turn on external plug-ins.** On the MPC, go to Preferences > Enhancements and switch on **Enable Enhancements**, then **External Plugin Support**. Wait a few seconds so the setting saves before you restart.
+3. **Make the plug-in folder.** At the top level of a drive the MPC uses (the internal drive, an SD card or a USB drive), create a folder named exactly `VST2 Plugins`.
+4. **Copy the plug-ins.** Unzip `ZuikoPlugs-Suite-v1-MPC.zip` and copy both folders, `ZuikoPlugs - VST - Too-Five-Nine` and `ZuikoPlugs - VST - The Blue Box`, into `VST2 Plugins`. Keep the folder names as they are.
+5. **Restart the MPC.** The plug-ins appear in the plug-in browser under **External VST Plugins**. The browser only updates at startup, so restart whenever you add or remove a plug-in.
+
+External plug-ins run inside MPC OS as community-supported software, so save your projects often. Plug-ins installed under an MPC OS older than 3.10.1 need moving into `VST2 Plugins` before they show up; the guide explains how.
+
 The MPC plug-ins differ from the desktop versions in a few ways:
 
 - **Voices:** both plug-ins run a limited number of voices on Gen 1 MPC systems.
