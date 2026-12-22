@@ -2,7 +2,7 @@
 
 **MSFG Host · Too-Five-Nine · The Blue Box**
 
-2 West Coast inspired MPE compatible virtual instruments and a complex sequencer host with built in audio processing, drum machine and external hardware control by ZuikoMedia, for macOS and Windows.
+2 West Coast inspired MPE compatible virtual instruments and a complex sequencer host with built in audio processing, drum machine and external hardware control by ZuikoMedia, for macOS, Windows and Linux.
 
 A standalone playground for virtual complex synthesis methodologies based on modular principles.
 
@@ -12,7 +12,7 @@ A standalone playground for virtual complex synthesis methodologies based on mod
 |---|---|---|
 | [**MSFG Host**](#msfg-host) | Two 16-stage function-generator sequencers that play any plug-in instrument, with LFOs, envelopes, a modulation matrix, drum synths and hardware-synth control | Standalone app (plus the MSFG-Midi plug-in) |
 | [**Too-Five-Nine**](#too-five-nine) | A well known WestCoast complex oscillator voice with wavefolder, low pass gate, binaural panner and spring reverb | AU, VST3, standalone |
-| [**The Blue Box**](#the-blue-box) | A polyphonic formant synthesizer with a three-band filter, low pass gate, pitch-shifting echo and FDN reverb | AU, VST3, standalone |
+| [**The Blue Box**](#the-blue-box) | A polyphonic formant synthesizer with a three-band filter, low pass gate, pitch-shifting echo and FDN reverb | AU, VST3, standalone (plus LV2 on Linux) |
 
 ---
 
@@ -22,6 +22,7 @@ A standalone playground for virtual complex synthesis methodologies based on mod
 |---|---|---|
 | **macOS** | [ZuikoPlugs-Suite-v1-Mac.zip](https://github.com/scrichton/zuikosuite/raw/main/releases/ZuikoPlugs-Suite-v1-Mac.zip) (47.6 MB) | `ZuikoPlugs Installer.pkg` and install instructions. Installs all three apps, the AU and VST3 plug-ins, the MSFG-Midi plug-ins, and the manuals |
 | **Windows (64-bit)** | [ZuikoPlugs-Suite-v1-Win.zip](https://github.com/scrichton/zuikosuite/raw/main/releases/ZuikoPlugs-Suite-v1-Win.zip) (35.1 MB) | A folder per product: MSFG Host (`.exe` + MSFG-Midi VST3), Too-Five-Nine (`.exe` + VST3), The Blue Box (`.exe` + VST3), with manuals and licence notices |
+| **Linux (64-bit, x86_64)** | [ZuikoPlugs-Suite-v1-Linux.zip](https://github.com/scrichton/zuikosuite/raw/main/releases/ZuikoPlugs-Suite-v1-Linux.zip) (36.2 MB) | A folder per product: MSFG Host (app + MSFG-Midi VST3), Too-Five-Nine (app + VST3), The Blue Box (app + VST3 + LV2), with manuals and licence notices |
 
 The files are also in the [`releases/`](releases) folder.
 
@@ -30,6 +31,8 @@ The files are also in the [`releases/`](releases) folder.
 **macOS**: unzip and run `ZuikoPlugs Installer.pkg`. Apps go to `/Applications`, plug-ins to `~/Library/Audio/Plug-Ins/Components` (AU) and `~/Library/Audio/Plug-Ins/VST3`, and manuals to `~/Documents/ZuikoPlugs`. The software isn't code-signed. The installer clears the quarantine flag for you, but if macOS still blocks an app, run `after-install.command` from `~/Documents/ZuikoPlugs`.
 
 **Windows**: unzip anywhere and run the `.exe` files. Copy each `.vst3` into `C:\Program Files\Common Files\VST3`. The apps aren't signed, so the first time you run one SmartScreen may show a warning: click **More info**, then **Run anyway**.
+
+**Linux**: unzip anywhere and run the apps from their folders (for example `./Too-Five-Nine`). Copy each `.vst3` folder to `~/.vst3` (just for you) or `/usr/lib/vst3` (all users), and The Blue Box's `.lv2` folder to `~/.lv2`, then rescan plug-ins in your host. In each standalone app, choose your audio device (ALSA or JACK) and MIDI input under **Options > Audio/MIDI Settings**. The builds need an X11 or XWayland desktop and were built on Ubuntu 22.04, so they run on Ubuntu 22.04, Debian 12 and newer.
 
 ## Manuals
 
@@ -45,7 +48,7 @@ The files are also in the [`releases/`](releases) folder.
 
 ## MSFG Host
 
-**Multi Stage Function Generator Host.** A standalone app that plays one plug-in instrument (Audio Unit on macOS, VST3 on Windows), or processes live audio, from two 16-stage sequencers inspired by the Buchla 248 Multiple Arbitrary Function Generator and the RYK 185.
+**Multi Stage Function Generator Host.** A standalone app that plays one plug-in instrument (Audio Unit on macOS, VST3 on Windows and Linux), or processes live audio, from two 16-stage sequencers inspired by the Buchla 248 Multiple Arbitrary Function Generator and the RYK 185.
 
 **Signal flow:** Sequencers 1 and 2 → notes, MIDI and matrix → instrument (or audio input) → channel strip FX 1 → 2 → 3 → mix (+ Boom-Tic drums through their own FX) → output and recorder.
 
@@ -153,7 +156,7 @@ The files are also in the [`releases/`](releases) folder.
 - **Drum FX:** three effect slots and a Mix control. Effect tails ring on for up to 10 s.
 
 ### Instrument, channel strip and recording
-- Hosts Audio Units (AUv2 and AUv3) on macOS and VST3 on Windows. Scan for installed plug-ins, then open the instrument's own editor.
+- Hosts Audio Units (AUv2 and AUv3) on macOS, and VST3 on Windows and Linux (from `~/.vst3`, `/usr/lib/vst3` and `/usr/local/lib/vst3`). Scan for installed plug-ins, then open the instrument's own editor.
 - **Audio input pass-through** when no instrument is loaded. A mono input is copied to every output.
 - **Channel strip:** three effect slots, each with an editor button, bypass and chooser. The matrix can drive their parameters.
 - **Recorder:** writes the final output, drums included, to a 24-bit WAV in `Documents/MSFG Host/Recordings`.
@@ -237,9 +240,11 @@ The files are also in the [`releases/`](releases) folder.
 - **Header:** Pan Spread, Level (−48 to +6 dB) and Zoom (50–150 %).
 - **OLED display:** shows the last control you touched, the voices and cores in use, and the pulse source.
 
-<img src="screenshots/too-five-nine/buchla-208c.jpg" width="33%" alt="Buchla 208C">
+<br>
 
 Inspired by my Buchla 208C, with all IRs directly captured from this unit's spring reverb.
+
+<img src="screenshots/too-five-nine/buchla-208c.jpg" width="33%" alt="Buchla 208C">
 
 ---
 
