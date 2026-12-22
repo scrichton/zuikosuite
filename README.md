@@ -2,7 +2,7 @@
 
 **MSFG Host · Too-Five-Nine · The Blue Box**
 
-2 West Coast inspired MPE compatible virtual instruments and a complex sequencer host with built in audio processing, drum machine and external hardware control by ZuikoMedia, for macOS, Windows and Linux.
+2 West Coast inspired MPE compatible virtual instruments and a complex sequencer host with built in audio processing, drum machine and external hardware control by ZuikoMedia, for macOS, Windows and Linux, with the two instruments also available for Akai MPC.
 
 A standalone playground for virtual complex synthesis methodologies based on modular principles.
 
@@ -11,8 +11,8 @@ A standalone playground for virtual complex synthesis methodologies based on mod
 | | What it is | Formats |
 |---|---|---|
 | [**MSFG Host**](#msfg-host) | Two 16-stage function-generator sequencers that play any plug-in instrument, with LFOs, envelopes, a modulation matrix, drum synths and hardware-synth control | Standalone app (plus the MSFG-Midi plug-in) |
-| [**Too-Five-Nine**](#too-five-nine) | A well known WestCoast complex oscillator voice with wavefolder, low pass gate, binaural panner and spring reverb | AU, VST3, standalone |
-| [**The Blue Box**](#the-blue-box) | A polyphonic formant synthesizer with a three-band filter, low pass gate, pitch-shifting echo and FDN reverb | AU, VST3, standalone (plus LV2 on Linux) |
+| [**Too-Five-Nine**](#too-five-nine) | A well known WestCoast complex oscillator voice with wavefolder, low pass gate, binaural panner and spring reverb | AU, VST3, standalone, MPC |
+| [**The Blue Box**](#the-blue-box) | A polyphonic formant synthesizer with a three-band filter, low pass gate, pitch-shifting echo and FDN reverb | AU, VST3, standalone, MPC (plus LV2 on Linux) |
 
 ---
 
@@ -23,6 +23,7 @@ A standalone playground for virtual complex synthesis methodologies based on mod
 | **macOS** | [ZuikoPlugs-Suite-v1-Mac.zip](https://github.com/scrichton/zuikosuite/raw/main/releases/ZuikoPlugs-Suite-v1-Mac.zip) (47.6 MB) | `ZuikoPlugs Installer.pkg` and install instructions. Installs all three apps, the AU and VST3 plug-ins, the MSFG-Midi plug-ins, and the manuals |
 | **Windows (64-bit)** | [ZuikoPlugs-Suite-v1-Win.zip](https://github.com/scrichton/zuikosuite/raw/main/releases/ZuikoPlugs-Suite-v1-Win.zip) (35.1 MB) | A folder per product: MSFG Host (`.exe` + MSFG-Midi VST3), Too-Five-Nine (`.exe` + VST3), The Blue Box (`.exe` + VST3), with manuals and licence notices |
 | **Linux (64-bit, x86_64)** | [ZuikoPlugs-Suite-v1-Linux.zip](https://github.com/scrichton/zuikosuite/raw/main/releases/ZuikoPlugs-Suite-v1-Linux.zip) (36.2 MB) | A folder per product: MSFG Host (app + MSFG-Midi VST3), Too-Five-Nine (app + VST3), The Blue Box (app + VST3 + LV2), with manuals and licence notices |
+| **Akai MPC** | [ZuikoPlugs-Suite-v1-MPC.zip](https://github.com/scrichton/zuikosuite/raw/main/releases/ZuikoPlugs-Suite-v1-MPC.zip) (1.0 MB) | Too-Five-Nine and The Blue Box as MPC plug-ins, built for both 32-bit (Gen 1) and 64-bit MPC hardware. See [MPC versions](#mpc-versions) |
 
 The files are also in the [`releases/`](releases) folder.
 
@@ -33,6 +34,17 @@ The files are also in the [`releases/`](releases) folder.
 **Windows**: unzip anywhere and run the `.exe` files. Copy each `.vst3` into `C:\Program Files\Common Files\VST3`. The apps aren't signed, so the first time you run one SmartScreen may show a warning: click **More info**, then **Run anyway**.
 
 **Linux**: unzip anywhere and run the apps from their folders (for example `./Too-Five-Nine`). Copy each `.vst3` folder to `~/.vst3` (just for you) or `/usr/lib/vst3` (all users), and The Blue Box's `.lv2` folder to `~/.lv2`, then rescan plug-ins in your host. In each standalone app, choose your audio device (ALSA or JACK) and MIDI input under **Options > Audio/MIDI Settings**. The builds need an X11 or XWayland desktop and were built on Ubuntu 22.04, so they run on Ubuntu 22.04, Debian 12 and newer.
+
+### MPC versions
+
+Too-Five-Nine and The Blue Box are available as plug-ins for Akai MPC hardware. There is no MPC version of MSFG Host: the MPC is a much better sequencer in this context, and every function of the plug-ins can be automated within the MPC.
+
+The MPC plug-ins differ from the desktop versions in a few ways:
+
+- **Voices:** both plug-ins run a limited number of voices on Gen 1 MPC systems.
+- **Effects removed:** the effects are removed from both plug-ins on MPC. That means no Head panner or Trampoline spring on Too-Five-Nine, and no Phon echo or FDN reverb on The Blue Box. The MPC has its own effects, which can be more efficient and easier to control.
+- **Oversampling:** oversampling was reduced so the plug-ins fit within the MPC's CPU, so extreme frequency modulation may not sound the same as on the desktop.
+- **Modulation:** each MPC plug-in has 8 modulation slots instead of the desktop's full pin matrix.
 
 ## Manuals
 
